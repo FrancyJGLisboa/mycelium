@@ -1,0 +1,14 @@
+{
+  "topic": "MYCELIUM",
+  "tier": "v3.1-20260211",
+  "credits_spent": 210,
+  "tasks": {
+    "spore": "f194f476-e546-49ba-b339-cd293ef2cd78",
+    "signal": "067a4c0b-cea1-4f7e-8b5f-5acbb1d6103b",
+    "hyphopodium": "b57ad500-5e01-4eeb-9eac-9f358ecb9bdf",
+    "arbuscule": "a3de4afe-3097-4ef2-a21f-fa7fe1cfbbda",
+    "interface": "776dd77d-afec-4562-9200-9cc563680703",
+    "root": "15668317-3bef-4144-9b56-f9aa1397edc1",
+    "network": "ffddc952-da30-4b32-b131-16b5e4e56c68"
+  }
+}
